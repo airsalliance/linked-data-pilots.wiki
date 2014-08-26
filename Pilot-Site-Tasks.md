@@ -1,7 +1,8 @@
 # Each Pilot Site's Tasks (performed in order, but each pilot can feasible start at a different time, and it will still work)
 
 1. Make a fictitious Linked Data set publicly available
-  * The fictitious data set will contain 2 Agencies, 5 Sites, 5 Services, 12 SiteServices 
+  * The fictitious data set will contain 2 Agencies, 5 Sites, 5 Services, 12 SiteServices
+  * Leave this up permanently for newcomers to test
 
 2. Put a SPARQL endpoint in front of the fictitious data set
   * Try querying the other pilots' Linked Data sets (get some taxonomy codes for a SiteService, play with inferencing, etc.)
