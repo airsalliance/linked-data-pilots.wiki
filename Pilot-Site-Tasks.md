@@ -2,7 +2,7 @@
 
 1. Make a fictitious Linked Data set publicly available
   * The fictitious data set will contain 2 Agencies, 5 Sites, 5 Services, 12 SiteServices
-  * Leave this up permanently for newcomers to test
+  * Leave this up permanently for newcomers to test against
 
 2. Put a SPARQL endpoint in front of the fictitious data set
   * Try querying the other pilots' Linked Data sets (get some taxonomy codes for a SiteService, play with inferencing, etc.)
@@ -11,6 +11,7 @@
   * url to be provided
   * so all traffic to the second, non-public fictitious data set will have to pass through the shared Gateway "Light"
   * Gateway Light just uses usernames and passwords, so we'll share these passwords out to each pilot site.
+  * Leave this up for newcomers to test against
 
 4. Put a SPARQL endpoint in front of the Gateway Light protected second fictitious data set from #3
   * Try querying the other pilots' Gateway Light protected second fictitious data sets (get some taxonomy codes for a SiteService, play with inferencing, etc.)
