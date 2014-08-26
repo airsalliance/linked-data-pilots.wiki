@@ -11,9 +11,19 @@
   * so all traffic to the second, non-public fictitious data set will have to pass through the shared Gateway "Light"
   * Gateway Light just uses usernames and passwords, so we'll share these passwords out to each pilot site.
 
-4. 
+4. Put a SPARQL endpoint in front of the Gateway Light protected second fictitious data set from #3
+  * Try querying the other pilots' Gateway Light protected second fictitious data sets (get some taxonomy codes for a SiteService, play with inferencing, etc.)
 
-## Creating a Linked Data Set Form
+5. Make a subset (~50 records) of the operational (live) I&R resource data set available as a third Linked Data Set and place that behind the shared Gateway Light
+  * this can be on-the-fly mapping to the operational relational database 
+  * or it can be a migrated data set
+
+6. Put a SPARQL endpoint in front of the Gateway Light protected operational data subset from #5
+  * Try querying the other pilots' Gateway Light protected operational data subsets (get some taxonomy codes for a SiteService, play with inferencing, etc.)
+
+End of Pilot
+
+After the Pilot, we'll explore using Gateway Full and complete data sets.
 
 
 
