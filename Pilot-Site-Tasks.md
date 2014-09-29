@@ -1,10 +1,13 @@
-# Each Pilot Site's Tasks (performed in order, but each pilot can feasibly start at a different time, and it will still work)
+# Each Pilot Site's Tasks 
+
+*tasks performed in sequential order, but each pilot can feasibly start at a different time, and it will still work
 
 1. Make a fictitious, sample Linked Data set publicly available
   * The fictitious data set will contain 2 Agencies, 5 Sites, 5 Services, and 12 SiteServices
   * Actual data can be used instead of fictitious data, if that is preferred, but note that this data will be public and freely accessible, and will become stale, since we don't expect this to be updated (though it could be)
   * Leave this up permanently for newcomers to test against
   * Note in the sample data's descriptive text, that it is fictitious and/or stale data, and only to be used for test purposes.
+  * If the new Linked Data set deviates from the AIRS Linked Open Vocabulary by using a different formats for the same concept (such as Open Hours), indicate which AIRS vocabulary terms are equivalent to the deviating new pilot vocabulary terms.
 
 2. Put a SPARQL endpoint in front of the fictitious data set
   * Try querying the other pilots' Linked Data sets (get some taxonomy codes for a SiteService, play with inferencing, etc.)
