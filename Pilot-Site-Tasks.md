@@ -9,7 +9,8 @@
   * Note in the sample data's descriptive text, that it is fictitious and/or stale data, and only to be used for test purposes.
   * If the new Linked Data set deviates from the AIRS Linked Open Vocabulary by using a different formats for the same concept (such as Open Hours), indicate which AIRS vocabulary terms are equivalent to the deviating new pilot vocabulary terms.
 
-## 2. Put a SPARQL endpoint in front of the fictitious data set
+## 2. Put a web query tool in front of the fictitious data set
+  * The web query tool is called a "SPARQL endpoint"
   * Try querying the other pilots' Linked Data sets (get some taxonomy codes for a SiteService, play with inferencing, etc.)
 
 ## 3. Put a complete copy of the fictitious Linked Data set behind the shared Pilot [Gateway "Light"](https://github.com/airs-linked-data/gateway/wiki/Gateway-Protocol-%22Light-Version%22-Requirements)
@@ -26,8 +27,9 @@
   * this can be on-the-fly mapping to the operational relational database 
   * or it can be a migrated data set
 
-## 6. Put a SPARQL endpoint in front of the Gateway Light protected operational data subset from #5
-  * Try querying the other pilots' Gateway Light protected operational data subsets (get some taxonomy codes for a SiteService, play with inferencing, etc.)
+## 6. Put a web query tool in front of the Gateway Light protected operational data subset from #5
+  * The web query tool is called a "SPARQL endpoint"
+  *Try querying the other pilots' Gateway Light protected operational data subsets (get some taxonomy codes for a SiteService, play with inferencing, etc.)
 
 End of Pilot
 
