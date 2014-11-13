@@ -18,7 +18,8 @@
   * Gateway Light just uses usernames and passwords, so we'll share these passwords out to each pilot site.
   * Leave this up for newcomers to test against
 
-## 4. Put a SPARQL endpoint in front of the Gateway Light protected second fictitious data set from #3
+## 4. Put a web query tool in front of the Gateway Light protected second fictitious data set from #3
+  * The web query tool is called a "SPARQL endpoint"
   * Try querying the other pilots' Gateway Light protected second fictitious data sets (get some taxonomy codes for a SiteService, play with inferencing, etc.)
 
 ## 5. Make a subset (~50 records) of the operational (live) I&R resource data set available as a third Linked Data Set and place that behind the shared Gateway Light
