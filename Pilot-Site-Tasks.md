@@ -23,7 +23,7 @@
   * The web query tool is called a "SPARQL endpoint"
   * Try querying the other pilots' Gateway Light protected second fictitious data sets (get some taxonomy codes for a SiteService, play with inferencing, etc.)
 
-## 5. Make a subset (~50 records) of the operational (live) I&R resource data set available as a third Linked Data Set and place that behind the shared Gateway Light
+## 5. Make a subset (~20 records) of the operational (live) I&R resource data set available as a third Linked Data Set and place that behind the shared Gateway Light
   * this can be on-the-fly mapping to the operational relational database 
   * or it can be a migrated data set
 
