@@ -2,7 +2,7 @@
 
 *tasks performed in sequential order, but each pilot can feasibly start at a different time, and it will still work
 
-## 1. Make a fictitious, sample Linked Data set publicly available
+## 1. Make a fictitious, sample Linked Data set publicly available of the minimum viable subset of data elements
   * The fictitious data set will contain 3 agency records.  Two of them should be complex with multiple sites, services, and siteservices.  1 of them will have just one site, one service, and one siteservice.
   * Actual data can be used instead of fictitious data, if that is preferred, but note that this data will be public and freely accessible, and will become stale, since we don't expect this to be updated (though it could be)
   * Leave this up permanently for newcomers to test against
