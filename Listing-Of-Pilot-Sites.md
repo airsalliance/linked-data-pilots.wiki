@@ -1,5 +1,5 @@
 | Pilot Site | Service Region | [[Pilot Task Phase | https://github.com/airs-linked-data/pilots/wiki/Pilot-Site-Tasks]] | Software Vendor*|
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | [[ 2-1-1 Abilene | http://www.211texas.org ]] | West Central Texas | 1 | VisionLink |
 | [[ The Information Center | http://theinfocenter.info/ ]] | Southeast Michigan | 1 | RTM Designs |
 | [[ 2-1-1 United Way of the Bay Area | http://www.uwba.org/about-us ]] | Bay Area, California | 1 | iCarol |
