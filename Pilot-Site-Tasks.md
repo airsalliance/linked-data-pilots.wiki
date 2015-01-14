@@ -11,13 +11,13 @@ The subset is:
 2 SiteService: hasTaxonomyCode (Need - AIRS Taxonomy)	
 3 Agency: hasFEIN (Agency Employer ID)
 4 Agency: vcard: organization-name (Agency Name)	
-5 Service: dct: title (Service Name)	
+5 Service: dct: title (Service Name) (this is not in the vocab and must be added)		
 6 Site: dct: title (Site Name)	
 7 SiteService: airs:servesGeographicArea (Service Area - FEMA code, county, province)
 8 Site:airs:hasAddress	
 9 Service:dct:description	
 10 SiteService airs:opensAtTimes (Open Hours)	
-11 SiteService: airs:requiresGeneralEligibility	
+11 SiteService: airs:requiresGeneralEligibility
 12 SiteService: airs:hasApplicationProcess	
 13 SiteService: airs:hasGenderRequirement	
 14 SiteService: airs:requiresDocument	
@@ -25,8 +25,9 @@ The subset is:
 16 SiteService: airs:hasLanguageAvailability	
 17 SiteService: vcard:hasTelephone (telephone #)
 18 SiteService: airs:hasInternetResource	
-19 *age - without gender	
-20 structure Fee										
+19 SiteService: hasAgeRequirement - without/independent of gender (this is not in the vocab and must be added)	
+20 SiteService: structuresFees
+							
   * The fictitious data set will contain 3 agency records.  Two of them should be complex with multiple sites, services, and siteservices.  1 of them will have just one site, one service, and one siteservice.
   * Actual data can be used instead of fictitious data, if that is preferred, but note that this data will be public and freely accessible, and will become stale, since we don't expect this to be updated (though it could be)
   * Leave this up permanently for newcomers to test against
