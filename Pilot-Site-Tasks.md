@@ -3,7 +3,30 @@
 *tasks performed in sequential order, but each pilot can feasibly start at a different time, and it will still work
 
 ## 1. Make a fictitious, sample Linked Data set publicly available of the minimum viable subset of data elements
-  * The minimum viable subset will consist of ~20 elements chosen from the [full AIRS Linked Open Vocabulary](https://raw.githubusercontent.com/airs-linked-data/lov/master/docs/airs_vocab.png).  The subset has not been determined yet, but early implementers can start working with any of the elements in the full set.
+  * The minimum viable subset will consist of ~20 elements chosen from the [full AIRS Linked Open Vocabulary](https://raw.githubusercontent.com/airs-linked-data/lov/master/docs/airs_vocab.png).  
+
+The subset is:
+
+1 agency location - postal code ZIP Code - geography - geocoding
+2 Need - taxonomy	
+3 Agency EIN	
+4 Agency Name	
+5 Service Name	
+6 Site Name	
+7 ServiceArea - FEMA code, county, province	
+8 Site:hasAddress	
+9 Service:dct:description	
+10 OpenHours	
+11 SiteService: general eligibility	
+12 hasApplicationProcess	
+13 SiteService: has genderRequirement	
+14 SiteService: requiresDocument	
+15 SiteService: servesGeographicArea 	
+16 SiteService: hasLanguageAvailability	
+17 telephone	
+18 internet resource	
+19 *age - without gender	
+20 structure Fee										
   * The fictitious data set will contain 3 agency records.  Two of them should be complex with multiple sites, services, and siteservices.  1 of them will have just one site, one service, and one siteservice.
   * Actual data can be used instead of fictitious data, if that is preferred, but note that this data will be public and freely accessible, and will become stale, since we don't expect this to be updated (though it could be)
   * Leave this up permanently for newcomers to test against
