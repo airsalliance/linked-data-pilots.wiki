@@ -14,17 +14,17 @@ The subset is:
 5 Service: dct: title (Service Name)	
 6 Site: dct: title (Site Name)	
 7 SiteService: airs:servesGeographicArea (Service Area - FEMA code, county, province)
-8 Site:hasAddress	
+8 Site:airs:hasAddress	
 9 Service:dct:description	
 10 SiteService airs:opensAtTimes (Open Hours)	
 11 SiteService: airs:requiresGeneralEligibility	
 12 SiteService: airs:hasApplicationProcess	
-13 SiteService: hasGenderRequirement	
-14 SiteService: requiresDocument	
-15 SiteService: servesGeographicArea **duplicate, we can assign another	
-16 SiteService: hasLanguageAvailability	
-17 telephone	
-18 internet resource	
+13 SiteService: airs:hasGenderRequirement	
+14 SiteService: airs:requiresDocument	
+15 SiteService: airs:servesGeographicArea **duplicate, we can assign another	
+16 SiteService: airs:hasLanguageAvailability	
+17 SiteService: vcard:hasTelephone (telephone #)
+18 SiteService: airs:hasInternetResource	
 19 *age - without gender	
 20 structure Fee										
   * The fictitious data set will contain 3 agency records.  Two of them should be complex with multiple sites, services, and siteservices.  1 of them will have just one site, one service, and one siteservice.
@@ -58,5 +58,4 @@ The subset is:
 End of Pilot
 
 After the Pilot, we'll explore using Gateway Full and complete data sets.
-
 
