@@ -7,21 +7,21 @@
 
 The subset is:
 
-1 Site: hasAddress (agency location - postal code ZIP Code - geography -geocoding)
+1 Site: hasAddress (Agency Site Location - postal code ZIP Code - geography -geocoding note: )
 2 SiteService: hasTaxonomyCode (Need - AIRS Taxonomy)	
-3 Agency: hasFEIN	
-4 Agency: vcard: organization-name	
-5 Service Name	
-6 Site Name	
-7 ServiceArea - FEMA code, county, province	
+3 Agency: hasFEIN (Agency Employer ID)
+4 Agency: vcard: organization-name (Agency Name)	
+5 Service: dct: title (Service Name)	
+6 Site: dct: title (Site Name)	
+7 SiteService: airs:servesGeographicArea (Service Area - FEMA code, county, province)
 8 Site:hasAddress	
 9 Service:dct:description	
-10 OpenHours	
-11 SiteService: general eligibility	
-12 hasApplicationProcess	
-13 SiteService: has genderRequirement	
+10 SiteService airs:opensAtTimes (Open Hours)	
+11 SiteService: airs:requiresGeneralEligibility	
+12 SiteService: airs:hasApplicationProcess	
+13 SiteService: hasGenderRequirement	
 14 SiteService: requiresDocument	
-15 SiteService: servesGeographicArea 	
+15 SiteService: servesGeographicArea **duplicate, we can assign another	
 16 SiteService: hasLanguageAvailability	
 17 telephone	
 18 internet resource	
