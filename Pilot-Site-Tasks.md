@@ -7,10 +7,10 @@
 
 The subset is:
 
-1 agency location - postal code ZIP Code - geography - geocoding
-2 Need - taxonomy	
-3 Agency EIN	
-4 Agency Name	
+1 Site: hasAddress (agency location - postal code ZIP Code - geography -geocoding)
+2 SiteService: hasTaxonomyCode (Need - AIRS Taxonomy)	
+3 Agency: hasFEIN	
+4 Agency: vcard: organization-name	
 5 Service Name	
 6 Site Name	
 7 ServiceArea - FEMA code, county, province	
