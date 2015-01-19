@@ -11,5 +11,6 @@ digital version at: http://www.manning.com/dwood/
 
 # Technical Subjects
 * [Jena](http://jena.apache.org/) Open Source Linked Data Framework
+* [Publishing Relational Databases as Linked Data](http://www.cs.toronto.edu/~oktie/slides/publishing-relational-databases-as-linked-data.pdf)
 * [RDF and SQL databases](http://www.w3.org/wiki/RdfAndSql) 
 * [Protocol for Updating Linked Data](http://en.wikipedia.org/wiki/SPARUL)
