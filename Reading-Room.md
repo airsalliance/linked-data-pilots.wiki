@@ -12,5 +12,7 @@ digital version at: http://www.manning.com/dwood/
 # Technical Subjects
 * [Jena](http://jena.apache.org/) Open Source Linked Data Framework
 * [Publishing Relational Databases as Linked Data](http://www.cs.toronto.edu/~oktie/slides/publishing-relational-databases-as-linked-data.pdf)
-* [RDF and SQL databases](http://www.w3.org/wiki/RdfAndSql) 
+* [Using RDF and SQL databases together](http://www.w3.org/wiki/RdfAndSql)
+* [How RDF Databases Differ from Other NoSQL Solutions](http://blog.datagraph.org/2010/04/rdf-nosql-diff)
+* [Differences Between a Graph Database and a Triple store](http://www.quora.com/What-are-the-differences-between-a-Graph-database-and-a-Triple-store)
 * [Protocol for Updating Linked Data](http://en.wikipedia.org/wiki/SPARUL)
