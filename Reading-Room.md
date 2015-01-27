@@ -14,5 +14,9 @@ digital version at: http://www.manning.com/dwood/
 * [Publishing Relational Databases as Linked Data](http://www.cs.toronto.edu/~oktie/slides/publishing-relational-databases-as-linked-data.pdf)
 * [Using RDF and SQL databases together](http://www.w3.org/wiki/RdfAndSql)
 * [How RDF Databases Differ from Other NoSQL Solutions](http://blog.datagraph.org/2010/04/rdf-nosql-diff)
+* Big Data (norel) Triplestores
+  * [A paper on using Jena with Hadoop's HBase](http://www.utdallas.edu/~vvk072000/Research/Jena-HBase-Ext/jena-hbase-ext.html)
+  * [Project site for Jena HBase](https://github.com/pgroth/hbase-rdf)
+  * [Cassandra + Jena](https://github.com/agazzarini/jena-nosql/tree/master/jena-nosql-binding/jena-nosql-binding-cassandra/src/main/java/org/gazzax/labs/jena/nosql/cassandra)
 * [Differences Between a Graph Database and a Triple store](http://www.quora.com/What-are-the-differences-between-a-Graph-database-and-a-Triple-store)
 * [Protocol for Updating Linked Data](http://en.wikipedia.org/wiki/SPARUL)
