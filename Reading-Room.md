@@ -10,6 +10,7 @@
 digital version at: http://www.manning.com/dwood/
 
 ## chat rooms (don't be shy)
+* http://www.freenode.net #swig
 
 ## social media
 
