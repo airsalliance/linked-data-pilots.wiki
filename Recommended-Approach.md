@@ -2,8 +2,8 @@
 
 ## Database Types in Information and Referral
 Relational databases (aka "SQL" in the diagram) tend to be the status quo for how information and referral systems store their agency, site, service and other application data such as user accounts. And increasingly, non-relational databases("Key-Value", "Big Table", "Document" in the diagram) are being used to store this same data.  
-![types of databases](https://raw.githubusercontent.com/airs-linked-data/pilots/master/doc/database_types.png)*
-Graph databases, (a subset of which are Linked Data [triplestores](http://en.wikipedia.org/wiki/Triplestore) are even less structured, and allow someone with access to easily traverse those linkages.  
+![types of databases](https://raw.githubusercontent.com/airs-linked-data/pilots/master/doc/database_types.png)
+Graph databases, (a subset of which are Linked Data [triplestores](http://en.wikipedia.org/wiki/Triplestore) are even less structured, and allow those with access to easily traverse those linkages.  
 
 ## Separation of Public from Private Data
 ![operational triplestore overlap](https://raw.githubusercontent.com/airs-linked-data/pilots/master/doc/operational_triplestore_overlap.png)
