@@ -26,8 +26,9 @@ digital version at: http://www.manning.com/dwood/
  * [original paper on topic](http://www.semantic-web-journal.net/system/files/swj666.pdf)
  * [product list](http://www.w3.org/2001/sw/rdb2rdf/wiki/Implementations)
  * [Bidirectional synching between a triplestore and a relational database: D2RQ++](http://cs.utdallas.edu/semanticweb/D2RQ-Ext/d2rq-extension.html)
-* [How RDF Databases Differ from Other NoSQL Solutions](http://blog.datagraph.org/2010/04/rdf-nosql-diff)
-* Big Data (norel) Triplestores
+* Using Linked Data and Big Data Together
+ * [How RDF Databases Differ from Other NoSQL Solutions](http://blog.datagraph.org/2010/04/rdf-nosql-diff)
+ * Big Data (norel) Triplestores
   * [A paper on using Jena with Hadoop's HBase](http://www.utdallas.edu/~vvk072000/Research/Jena-HBase-Ext/jena-hbase-ext.html)
   * [Project site for Jena HBase](https://github.com/pgroth/hbase-rdf)
   * [Cassandra + Jena](https://github.com/agazzarini/jena-nosql/tree/master/jena-nosql-binding/jena-nosql-binding-cassandra/src/main/java/org/gazzax/labs/jena/nosql/cassandra)
