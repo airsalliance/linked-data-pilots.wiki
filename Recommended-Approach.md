@@ -9,6 +9,8 @@ Graph databases, (a subset of which are Linked Data [triplestores](http://en.wik
 
 Maintaining a triplestore that is bidirectionally synchronized with an operational  relational database has several advantages to converting to Linked Data (RDF/JSON-LD) "on the fly".
 
+ * less processing power to provide Linked Data if there is a persistent triplestore, versus on the fly
+ * additional capabilities arise by having a committed Linked Data triplestore, such as the ability to have partner agencies directly update the triplestore with the [SPARUL](http://en.wikipedia.org/wiki/SPARUL) protocol.
  
 \*images taken from http://25.media.tumblr.com/tumblr_m7bf8o6H8D1r4xhz2o1_500.png and http://www.cbsolution.net/techniques/ontarget/rsrc/2010-05/relational.png  
 \*\*Also check out: http://www.cbsolution.net/techniques/ontarget/databases_relational_vs_object_vs
