@@ -32,4 +32,5 @@ digital version at: http://www.manning.com/dwood/
 * [Protocol for Updating Linked Data](http://en.wikipedia.org/wiki/SPARUL)
 
 ##Linked Data in Motion - Payload Formats
-* [JSON-LD Playground](http://json-ld.org/playground/)
+* [New School: JSON-LD Playground](http://json-ld.org/playground/)
+* [Old School: RDF](http://www.linkeddatatools.com/introducing-rdf-part-2)
