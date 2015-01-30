@@ -14,6 +14,8 @@ Maintaining a triplestore that is bidirectionally synchronized with an operation
 
  * less processing power to provide Linked Data if there is a persistent triplestore, versus on the fly
  * additional capabilities arise by having a committed Linked Data triplestore, such as the ability to have partner agencies directly update the triplestore with the [SPARUL](http://en.wikipedia.org/wiki/SPARUL) protocol.
+ * operational database with user accounts and client personal identifying data isn't compromised by being opened to the public
+ * external partner contributed expansion data elements do not affect the operational database
  
 \*images taken from http://25.media.tumblr.com/tumblr_m7bf8o6H8D1r4xhz2o1_500.png and http://www.cbsolution.net/techniques/ontarget/rsrc/2010-05/relational.png  
 \*\*Also check out: http://www.cbsolution.net/techniques/ontarget/databases_relational_vs_object_vs
