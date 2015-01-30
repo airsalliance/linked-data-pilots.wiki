@@ -32,6 +32,7 @@ digital version at: http://www.manning.com/dwood/
   * [A paper on using Jena with Hadoop's HBase](http://www.utdallas.edu/~vvk072000/Research/Jena-HBase-Ext/jena-hbase-ext.html)
   * [Project site for Jena HBase](https://github.com/pgroth/hbase-rdf)
   * [Cassandra + Jena](https://github.com/agazzarini/jena-nosql/tree/master/jena-nosql-binding/jena-nosql-binding-cassandra/src/main/java/org/gazzax/labs/jena/nosql/cassandra)
+  * not free: http://link.springer.com/chapter/10.1007%2F978-3-642-41338-4_20
 * [Differences Between a Graph Database and a Triple store](http://www.quora.com/What-are-the-differences-between-a-Graph-database-and-a-Triple-store)
 * [Protocol for Updating Linked Data](http://en.wikipedia.org/wiki/SPARUL)
 
