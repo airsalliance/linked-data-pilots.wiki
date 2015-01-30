@@ -8,9 +8,11 @@ Graph databases, (a subset of which are Linked Data [triplestores](http://en.wik
 ## A Model for Separation of Public from Private Data
 ![operational triplestore overlap](https://raw.githubusercontent.com/airs-linked-data/pilots/master/doc/operational_triplestore_overlap.png)
 
-Goals
+###Goals
 * Linked Data Triplestore should ideally completely available and explorable by the public (though there may be usage terms according to the policies of the particular I&R system)
 * Partner agencies of the I&R may want to extend the Linked Data describing them.  This could be updated directly in the I&R triplestore, or linked to the partner agency's own triplestore.
+
+###Advantages
 
 Maintaining a triplestore that is bidirectionally synchronized with an operational  relational database has several advantages to converting to Linked Data (RDF/JSON-LD) "on the fly" with no triplestore.
 
