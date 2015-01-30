@@ -10,7 +10,7 @@ Graph databases, (a subset of which are Linked Data [triplestores](http://en.wik
 * Linked Data Triplestore should ideally completely available and explorable by the public (though there may be usage terms according to the policies of the particular I&R system)
 * Partner agencies of the I&R may want to extend the Linked Data describing them.  This could be updated directly in the I&R triplestore, or linked to the partner agency's own triplestore.
 
-Maintaining a triplestore that is bidirectionally synchronized with an operational  relational database has several advantages to converting to Linked Data (RDF/JSON-LD) "on the fly".
+Maintaining a triplestore that is bidirectionally synchronized with an operational  relational database has several advantages to converting to Linked Data (RDF/JSON-LD) "on the fly" with no triplestore.
 
  * less processing power to provide Linked Data if there is a persistent triplestore, versus on the fly
  * additional capabilities arise by having a committed Linked Data triplestore, such as the ability to have partner agencies directly update the triplestore with the [SPARUL](http://en.wikipedia.org/wiki/SPARUL) protocol.
