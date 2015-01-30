@@ -1,4 +1,4 @@
-# Recommended Approach for Building Linked Data into Any Information and Referral System
+# A Recommended Approach for Building Linked Data into Any Human Services Information and Referral System
 
 ## Database Types in Information and Referral
 Relational databases (aka "SQL" in the diagram) tend to be the status quo for how information and referral systems store their agency, site, service and other application data such as user accounts. And increasingly, non-relational databases("Key-Value", "Big Table", "Document" in the diagram) are being used to store this same data.  
@@ -6,6 +6,8 @@ Relational databases (aka "SQL" in the diagram) tend to be the status quo for ho
 Graph databases, (a subset of which are Linked Data [triplestores](http://en.wikipedia.org/wiki/Triplestore) are even less structured, and allow someone with access to easily traverse those linkages.  
 
 ## Separation of Public from Private Concerns
+* Linked Data Triplestore should ideally completely available and explorable by the public (though there may be usage terms according to the policies of the particular I&R system)
+* Partner agencies of the I&R may want to extend the Linked Data describing them.  This could be updated directly in the I&R triplestore, or linked to the partner agency's own triplestore.
 
 Maintaining a triplestore that is bidirectionally synchronized with an operational  relational database has several advantages to converting to Linked Data (RDF/JSON-LD) "on the fly".
 
