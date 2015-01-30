@@ -7,4 +7,5 @@ Graph databases, (a subset of which are Linked Data [triplestores](http://en.wik
 Maintaining a triplestore that is bidirectionally synchronized with an operational  relational database has several advantages to converting
 
  
-*images taken from http://25.media.tumblr.com/tumblr_m7bf8o6H8D1r4xhz2o1_500.png and http://www.cbsolution.net/techniques/ontarget/rsrc/2010-05/relational.png  Also check out http://www.cbsolution.net/techniques/ontarget/databases_relational_vs_object_vs
+*images taken from http://25.media.tumblr.com/tumblr_m7bf8o6H8D1r4xhz2o1_500.png and http://www.cbsolution.net/techniques/ontarget/rsrc/2010-05/relational.png  
+**Also check out: http://www.cbsolution.net/techniques/ontarget/databases_relational_vs_object_vs
