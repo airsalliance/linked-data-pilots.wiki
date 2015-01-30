@@ -23,6 +23,7 @@ digital version at: http://www.manning.com/dwood/
 * [Publishing Relational Databases as Linked Data](http://www.cs.toronto.edu/~oktie/slides/publishing-relational-databases-as-linked-data.pdf)
 * Using RDF and SQL databases together
  * [general discussion of using the two together](http://www.w3.org/wiki/RdfAndSql)
+ * [product list](http://www.w3.org/2001/sw/rdb2rdf/wiki/Implementations)
  * [Bidirectional synching between a triplestore and a relational database: D2RQ++](http://cs.utdallas.edu/semanticweb/D2RQ-Ext/d2rq-extension.html)
 * [How RDF Databases Differ from Other NoSQL Solutions](http://blog.datagraph.org/2010/04/rdf-nosql-diff)
 * Big Data (norel) Triplestores
