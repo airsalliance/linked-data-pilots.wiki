@@ -1,7 +1,7 @@
 Recommended Approach for Building Linked Data into Any Information and Referral System
 
 Relational databases tend to be the status quo for how information and referral systems store their agency, site, service and other application data such as user accounts. And increasingly, non-relational databases are being used to store this same data.  
-
+![types of databases](https://raw.githubusercontent.com/airs-linked-data/pilots/master/doc/database_types.png)
 Graph databases, (a subset of which are Linked Data [triplestores](http://en.wikipedia.org/wiki/Triplestore) are even less structured, and allow someone with access to easily traverse those linkages.  
 
 Maintaining a triplestore that is bidirectionally synchronized with an operational  relational database has several advantages to converting 
