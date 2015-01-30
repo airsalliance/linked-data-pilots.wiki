@@ -9,8 +9,16 @@
 * http://www.amazon.com/Linked-Data-David-Wood/dp/1617290394  
 digital version at: http://www.manning.com/dwood/
 
+## chat rooms (don't be shy)
+
+## social media
+
+
 # Technical Subjects
+## Linked Data Open Source Server Systems
 * [Jena](http://jena.apache.org/) Open Source Linked Data Framework
+
+## Storing Your Linked Data
 * [Publishing Relational Databases as Linked Data](http://www.cs.toronto.edu/~oktie/slides/publishing-relational-databases-as-linked-data.pdf)
 * Using RDF and SQL databases together
  * [general discussion of using the two together](http://www.w3.org/wiki/RdfAndSql)
@@ -22,3 +30,6 @@ digital version at: http://www.manning.com/dwood/
   * [Cassandra + Jena](https://github.com/agazzarini/jena-nosql/tree/master/jena-nosql-binding/jena-nosql-binding-cassandra/src/main/java/org/gazzax/labs/jena/nosql/cassandra)
 * [Differences Between a Graph Database and a Triple store](http://www.quora.com/What-are-the-differences-between-a-Graph-database-and-a-Triple-store)
 * [Protocol for Updating Linked Data](http://en.wikipedia.org/wiki/SPARUL)
+
+##Linked Data in Motion - Payload Formats
+* [JSON-LD Playground](http://json-ld.org/playground/)
