@@ -21,7 +21,7 @@ The subset is:
     12. SiteService: airs:hasApplicationProcess	
     13. SiteService: airs:hasGenderRequirement	
     14. SiteService: airs:requiresDocument	
-    15. SiteService: airs:servesGeographicArea **duplicate, we can assign another	
+    15. **had a duplicate, so we can assign another (probably taxonomy description)
     16. SiteService: airs:hasLanguageAvailability	
     17. SiteService: vcard:hasTelephone (telephone #)
     18. SiteService: airs:hasInternetResource	
