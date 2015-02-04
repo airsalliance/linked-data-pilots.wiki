@@ -14,7 +14,7 @@ The subset is:
     5. Service: dct: title (Service Name) (this is not in the vocab and must be added)		
     6. Site: dct: title (Site Name)	
     7. SiteService: airs:servesGeographicArea (Service Area - FEMA code, county, province)
-    8. Site:airs:hasAddress	
+    8. **had a duplicate, so we can assign another here	
     9. Service:dct:description	
     10. SiteService airs:opensAtTimes (Open Hours)	
     11. SiteService: airs:requiresGeneralEligibility
