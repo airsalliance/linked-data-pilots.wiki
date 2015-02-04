@@ -14,6 +14,9 @@ digital version at: http://www.manning.com/dwood/
 
 ## social media
 
+## user software for editing Linked Data
+* [Protégé (free)](http://protege.stanford.edu/)
+* [Other tools](http://www.w3.org/wiki/Ontology_editors)
 
 # Technical Subjects
 ## Linked Data Open Source Server Systems
