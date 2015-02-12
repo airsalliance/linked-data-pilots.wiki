@@ -23,6 +23,7 @@ digital version at: http://www.manning.com/dwood/
 * [Jena](http://jena.apache.org/) Open Source Linked Data Framework
 
 ## Storing Your Linked Data
+* [RDF in a nutshell - slides](http://www.slideshare.net/fabien_gandon/rdf-in-a-nutshell-v1)
 * [Publishing Relational Databases as Linked Data](http://www.cs.toronto.edu/~oktie/slides/publishing-relational-databases-as-linked-data.pdf)
 * Using RDF and SQL databases together
  * [general discussion of using the two together](http://www.w3.org/wiki/RdfAndSql)
