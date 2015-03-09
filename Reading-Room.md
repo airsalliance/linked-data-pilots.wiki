@@ -8,6 +8,7 @@
 * http://linkeddatabook.com/editions/1.0/#htoc7
 * http://www.amazon.com/Linked-Data-David-Wood/dp/1617290394  
 digital version at: http://www.manning.com/dwood/
+* [General guidelines for posting data on the web](http://www.w3.org/TR/2015/WD-dwbp-20150224/)
 
 ## chat rooms (don't be shy)
 * http://www.freenode.net #swig
