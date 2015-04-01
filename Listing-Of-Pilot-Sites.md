@@ -13,6 +13,7 @@
 
 Pilot Status Chart
 [](../blob/master/doc/pilot_status.png)
+![](https://github.com/airs-linked-data/pilots/blob/master/doc/pilot_status.png)
 
 
 
