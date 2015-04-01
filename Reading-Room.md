@@ -3,6 +3,9 @@
 ## videos
 * Tim Berners-Lee's [TED Talk](http://www.ted.com/talks/tim_berners_lee_on_the_next_web)
 * [General Introduction to Linked Data](https://www.youtube.com/watch?v=4x_xzT5eF5Q)
+* [Build a Small Knowledge Graph Part 1 of 3: Creating and Processing Linked Data](https://www.youtube.com/watch?v=L7TCCN3stWc)
+* [Linked Data for Libraries - the Cornell, Harvard, Stanford shared library project](https://www.youtube.com/watch?v=fWfEYcnk8Z8)
+* [Linked Data: Real World Implementation Case Study - talk at API Con 2014](https://www.youtube.com/watch?v=L7TCCN3stWc)
 
 ## books
 * http://linkeddatabook.com/editions/1.0/#htoc7
