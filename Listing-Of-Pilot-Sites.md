@@ -11,4 +11,7 @@
 
 * The software vendor may not be affiliated in any way with this project, and this information is just listed to inform other implementers of AIRS Linked Data what approaches are being taken by other customers using the same product.
 
+Pilot Status 
+![](https://docs.google.com/spreadsheets/d/1Skk-SSjKzOwxFehPWc-0SzQdm4wwyYAbwV5wNh-bJ0g/pubhtml?gid=0&single=true)
+
 
