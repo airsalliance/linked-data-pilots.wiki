@@ -14,4 +14,6 @@
 Pilot Status 
 ![](https://docs.google.com/spreadsheets/d/1Skk-SSjKzOwxFehPWc-0SzQdm4wwyYAbwV5wNh-bJ0g/pubhtml?gid=0&single=true)
 
+<iframe src="https://docs.google.com/spreadsheets/d/1Skk-SSjKzOwxFehPWc-0SzQdm4wwyYAbwV5wNh-bJ0g/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false"></iframe>
+
 
