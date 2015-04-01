@@ -12,7 +12,6 @@
 * The software vendor may not be affiliated in any way with this project, and this information is just listed to inform other implementers of AIRS Linked Data what approaches are being taken by other customers using the same product.
 
 Pilot Status Chart
-[](../blob/master/doc/pilot_status.png)
 ![](https://github.com/airs-linked-data/pilots/blob/master/doc/pilot_status.png)
 
 
