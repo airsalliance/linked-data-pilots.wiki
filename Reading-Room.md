@@ -23,6 +23,13 @@ digital version at: http://www.manning.com/dwood/
 * [Other tools](http://www.w3.org/wiki/Ontology_editors)
 
 # Technical Subjects
+
+## AIRS' Linked Data vocabulary borrows from existing standards like iCalendar, vcard (for contacts and addresses, OpeningHours, and Dublin Core (for metadata).  Here are links to those full specs:
+*[vcard - http://www.w3.org/TR/vcard-rdf/](http://www.w3.org/TR/vcard-rdf/)
+*[ical - http://www.w3.org/TR/rdfcal/](http://www.w3.org/TR/rdfcal/)
+*[openinghours.io](http://openinghours.io/)
+*[Dublin Core](http://dublincore.org/schemas/rdfs/)
+
 ## Linked Data Open Source Server Systems
 * [Jena](http://jena.apache.org/) Open Source Linked Data Framework
 
