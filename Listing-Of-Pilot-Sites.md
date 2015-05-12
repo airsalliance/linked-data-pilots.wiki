@@ -1,4 +1,4 @@
-| Pilot Site | Service Region | [[Pilot Task Phase Currently On| https://github.com/airs-linked-data/pilots/wiki/Pilot-Site-Tasks]] | Software Vendor*| Triplestore/SPARQL |
+| Pilot Site | Service Region | [[Pilot Task Phase Currently On| https://github.com/airs-linked-data/pilots/wiki/Pilot-Site-Tasks]] | Software Vendor*| Triplestore SPARQL |
 | --- | --- | --- | --- | --- |
 | [[ 211 Abilene | http://www.211texas.org ]] | West Central Texas | 1 | VisionLink | [url](http://104.154.69.83), [sparql](http://104.154.69.83/Abilene/sparql)
 | [[ The Information Center | http://theinfocenter.info/ ]] | Southeast Michigan | 1 | RTM Designs |
