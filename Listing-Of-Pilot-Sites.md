@@ -7,7 +7,7 @@
 | [[ 211 United Way of Connecticut | http://www.ctunitedway.org  ]] | Connecticut | 1 | iCarol | [url](http://104.197.55.108),[sparql](http://104.197.55.108/Connecticut/sparql) (not up yet)
 | [[ 211 LA County | https://www.211la.org ]] | Los Angeles County | 1 | self | (not up yet)
 | [[ 211 Switchboard of Miami | http://switchboardmiami.org ]] | Greater Miami | 1 | Bowman Systems | [url](http://104.197.24.64),[sparql](http://104.197.24.64/Miami/sparql) (not up yet)
-| [[ 211 Ontario | http://www.211ontario.ca ]] | Ontario, Canada | 1 | iCarol | [url](http://23.251.152.188),[sparql](http://23.251.152.188/Ontario/sparql) (not up yet)|
+| [[ 211 Ontario | http://www.211ontario.ca ]] | Ontario, Canada | 1 | iCarol | [url](http://23.251.152.188),[sparql](http://23.251.152.188/Ontario/sparql)|
 
 * The software vendor may not be affiliated in any way with this project, and this information is just listed to inform other implementers of AIRS Linked Data what approaches are being taken by other customers using the same product.
 
