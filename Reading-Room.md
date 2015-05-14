@@ -35,7 +35,7 @@ digital version at: http://www.manning.com/dwood/
   * [SPARQL by Example](http://www.w3.org/2009/Talks/0615-qbe/)
   * [Jena's SPARQL Tutorial](https://jena.apache.org/tutorials/sparql.html)
   * [How to Use SPARQL](http://data-gov.tw.rpi.edu/wiki/How_to_use_SPARQL#A_simple_query)
-* Online SPARQL browser (just paste in your SPARQL):[http://www.sparql.org/sparql.html](http://www.sparql.org/sparql.html)
+* Online SPARQL browser (just paste in your SPARQL): [http://www.sparql.org/sparql.html](http://www.sparql.org/sparql.html)
 
 
 ## Linked Data Open Source Server Systems
