@@ -30,6 +30,13 @@ digital version at: http://www.manning.com/dwood/
 * [openinghours.io](http://openinghours.io/)
 * [Dublin Core](http://dublincore.org/schemas/rdfs/)
 
+## SPARQL 
+* Tutorials 
+  * [SPARQL by Example](http://www.w3.org/2009/Talks/0615-qbe/)
+  * [Jena's SPARQL Tutorial](https://jena.apache.org/tutorials/sparql.html)
+  * [How to Use SPARQL](http://data-gov.tw.rpi.edu/wiki/How_to_use_SPARQL#A_simple_query)
+
+
 ## Linked Data Open Source Server Systems
 * [Jena](http://jena.apache.org/) Open Source Linked Data Framework
 
