@@ -1,3 +1,13 @@
+Try these sample queries of the pilot's data which uses [this vocabulary](https://github.com/airs-linked-data/lov/blob/master/doc/airs_vocabulary.png):
+all the agency names in the pilot (we only have a little data; look at the bottom of the page for all the results listed): [http://tinyurl.com/m4mjtkq]
+
+all the taxonomy codes: [http://tinyurl.com/nxabelv](http://tinyurl.com/nxabelv)
+
+all the taxonomy codes, looking first at each site service: [http://tinyurl.com/mu4kwhh](http://tinyurl.com/mu4kwhh)
+
+
+*We are currently having a contest for the best SPARQL query, due June 11.   
+
 | Pilot Site | Service Region | [[Pilot Task Phase Currently On| https://github.com/airs-linked-data/pilots/wiki/Pilot-Site-Tasks]] | Software Vendor*| Home Triplestore SPARQL |
 | --- | --- | --- | --- | --- |
 | [[ 211 Abilene | http://www.211texas.org ]] | West Central Texas | 1 | VisionLink | [home](http://104.154.69.83), [data](http://104.154.69.83/Abilene/data), [sparql](http://104.154.69.83/Abilene/sparql)
