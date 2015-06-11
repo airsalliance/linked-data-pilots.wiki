@@ -9,6 +9,8 @@
 
 ## articles
 *[Libraries and Linked Data](http://lj.libraryjournal.com/2015/02/technology/oclc-works-toward-linked-data-environment-ala-midwinter-2015/#_)
+*[Open311 Ontology](http://semantic-web-journal.org/content/ontology-open-311-data-0)
+*[CitySDK - a Linked Data API](http://www.citysdk.eu)
 
 ## books
 * http://linkeddatabook.com/editions/1.0/#htoc7
