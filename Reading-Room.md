@@ -17,7 +17,7 @@
 * http://www.amazon.com/Linked-Data-David-Wood/dp/1617290394  
 digital version at: http://www.manning.com/dwood/
 * [General guidelines for posting data on the web](http://www.w3.org/TR/2015/WD-dwbp-20150224/)
-* [Linked Data Management -mostly for software providers](https://books.google.com/books?id=22fOBQAAQBAJ&pg=PA205)
+* [Linked Data Management - mostly for software providers](https://books.google.com/books?id=22fOBQAAQBAJ&pg=PA205)
 
 ## chat rooms (don't be shy)
 * http://www.freenode.net #swig
