@@ -7,6 +7,9 @@
 * [Linked Data for Libraries - the Cornell, Harvard, Stanford shared library project](https://www.youtube.com/watch?v=fWfEYcnk8Z8)
 * [Linked Data: Real World Implementation Case Study - talk at API Con 2014](https://www.youtube.com/watch?v=L7TCCN3stWc)
 
+## articles
+*[Libraries and Linked Data](http://lj.libraryjournal.com/2015/02/technology/oclc-works-toward-linked-data-environment-ala-midwinter-2015/#_)
+
 ## books
 * http://linkeddatabook.com/editions/1.0/#htoc7
 * http://www.amazon.com/Linked-Data-David-Wood/dp/1617290394  
