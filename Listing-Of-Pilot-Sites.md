@@ -7,7 +7,7 @@ Try these sample queries of the pilot's data which uses [this vocabulary](https:
 * all the taxonomy codes, looking first at each site service: [http://tinyurl.com/mu4kwhh](http://tinyurl.com/mu4kwhh)
 
 
-*We are currently having a contest for the best SPARQL query, due June 11.   
+*We conducted a contest for the best SPARQL query on June 11.   
 
 | Pilot Site | Service Region | [[Pilot Task Phase Currently On| https://github.com/airs-linked-data/pilots/wiki/Pilot-Site-Tasks]] | Software Vendor*| Home Triplestore SPARQL |
 | --- | --- | --- | --- | --- |
